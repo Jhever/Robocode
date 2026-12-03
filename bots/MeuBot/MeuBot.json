@@ -1,0 +1,10 @@
+{
+  "name": "MeuBot",
+  "version": "1.0",
+  "authors": ["Jheverson"],
+  "description": "Bot de IA em Python",
+  "countryCodes": ["br"],
+  "gameTypes": ["classic", "melee", "1v1"],
+  "platform": "Python 3",
+  "programmingLang": "Python"
+}
